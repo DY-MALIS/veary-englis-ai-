@@ -1,0 +1,6 @@
+{
+  "name": "Veary English AI",
+  "description": "AI-powered English learning game with a personalized Khmer tutor named Vanny. Learn English through interactive games, listening, and speaking with 24/7 AI support in Khmer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
